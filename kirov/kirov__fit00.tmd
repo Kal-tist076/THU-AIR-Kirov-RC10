@@ -1,0 +1,1668 @@
+<[file][][]
+    <[int32][dynamics][0]
+        <[string8][object][telemetry]
+            <[string8][Name][Telemetry]>
+            <[string8][Body][Fuselage]>
+            <[string8][Value0][LeftDriveShaft.GetRotationSpeed]>
+            <[string8][Name0][Left RPM]>
+            <[string8][Value1][RightDriveShaft.GetRotationSpeed]>
+            <[string8][Name1][Right RPM]>
+            <[string8][RotationSpeed0][LeftDriveShaft.GetRotationSpeed]>
+            <[string8][RotationSpeed1][RightDriveShaft.GetRotationSpeed]>
+        >
+        <[string8][object][camera]
+            <[string8][Name][Camera0]>
+            <[string8][Body][Fuselage]>
+            <[tmvector3d][R0][1.14 0 0.43]>
+            <[tmvector3d][X0][1 0 0]>
+            <[uint32][ID][0]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][Fuselage]>
+            <[float64][Mass][8.67]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmvector3d][R0][0.40164098 0 -0.01153633]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][1.45603722 -1.1 -0.08172077 -1.1 8.12632837 -0 -0.08172077 -0 7.92475394]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][Tail]>
+            <[float64][Mass][1.2]>
+            <[tmvector3d][R0][-2.15 0 0.22]>
+            <[tmvector3d][InertiaLength][1.45 0.62 1.16]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][ElevatorBody]>
+            <[float64][Mass][0.15]>
+            <[tmvector3d][R0][-2.8994949 0 0.99840006]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.01614451 0 0 0 0.00008981 0 0 0 0.01622731]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][RudderBody]>
+            <[float64][Mass][0.2]>
+            <[tmvector3d][R0][-2.81881836 0.00000069 0.29190208]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.01784153 -0 -0.00025311 -0 0.01805569 -0.00000001 -0.00025311 -0.00000001 0.00023177]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][LeftWing]>
+            <[float64][Mass][1.06]>
+            <[tmvector3d][R0][0.02874528 1.2890566 0.02067925]>
+            <[tmvector3d][InertiaLength][0.5278115 2.05358699 0.12619872]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][LeftTip]>
+            <[float64][Mass][0.105]>
+            <[tmvector3d][R0][-0.145 2.829 0.026]>
+            <[tmvector3d][InertiaLength][0.3 0.28 0.05]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][AileronLeftBody]>
+            <[float64][Mass][0.15]>
+            <[tmvector3d][R0][-0.22936953 2.2921946 0.01101521]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.00731598 0.00003604 -0.00001179 0.00003604 0.00012143 0.00002134 -0.00001179 0.00002134 0.00742631]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][FlapLeftBody]>
+            <[float64][Mass][0.4]>
+            <[tmvector3d][R0][-0.24195508 1.1747137 0.01058585]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.0676996 -0.00033631 -0.00002196 -0.00033631 0.00038148 0.00010837 -0.00002196 0.00010837 0.06805979]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][AirbrakeLeftBody]>
+            <[float64][Mass][0.2]>
+            <[tmvector3d][R0][-0.20698496 1.17649387 0.02729955]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.03381771 -0.0000004 -0.0000089 -0.0000004 0.00006128 0.00012721 -0.0000089 0.00012721 0.03387364]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][RightWing]>
+            <[float64][Mass][1.06]>
+            <[tmvector3d][R0][0.02874528 -1.2890566 0.02067925]>
+            <[tmvector3d][InertiaLength][0.5278115 2.05358699 0.12619872]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][RightTip]>
+            <[float64][Mass][0.105]>
+            <[tmvector3d][R0][-0.145 -2.829 0.026]>
+            <[tmvector3d][InertiaLength][0.3 0.28 0.05]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][AileronRightBody]>
+            <[float64][Mass][0.15]>
+            <[tmvector3d][R0][-0.22936953 -2.2921946 0.01101521]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.00731598 -0.00003604 -0.00001179 -0.00003604 0.00012143 -0.00002134 -0.00001179 -0.00002134 0.00742631]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][FlapRightBody]>
+            <[float64][Mass][0.4]>
+            <[tmvector3d][R0][-0.24195508 -1.1747137 0.01058585]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.0676996 0.00033631 -0.00002196 0.00033631 0.00038148 -0.00010837 -0.00002196 -0.00010837 0.06805979]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][AirbrakeRightBody]>
+            <[float64][Mass][0.2]>
+            <[tmvector3d][R0][-0.20698493 -1.17649244 0.02729957]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+            <[tmmatrix3d][Inertia][0.03381763 0.0000004 -0.0000089 0.0000004 0.00006128 -0.00012721 -0.0000089 -0.00012721 0.03387355]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Tail]>
+            <[string8][Geometry][Fuselage]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Tail]>
+            <[string8][Geometry][Fuselage1]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage2]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage3]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage4]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage5]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage6]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage7]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage8]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage9]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage10]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Fuselage]>
+            <[string8][Geometry][Fuselage11]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][LeftWing]>
+            <[string8][Geometry][Fuselage12]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][RightWing]>
+            <[string8][Geometry][Fuselage13]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][Tail]>
+            <[string8][Geometry][Fuselage14]>
+            <[float64][K][55000]>
+            <[float64][D][230]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][LeftTip]>
+            <[string8][Geometry][LeftTip]>
+            <[float64][K][8500]>
+            <[float64][D][38]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Body][RightTip]>
+            <[string8][Geometry][RightTip]>
+            <[float64][K][8500]>
+            <[float64][D][38]>
+        >
+        <[string8][object][receiver]
+            <[string8][Name][Receiver]>
+            <[string8array][ChannelInputNames][Throttle Aileron Elevator Rudder Flaps Wheel-Brake Retractable-Gear Airbrake]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][ThrottleInput]>
+            <[string8][Input][Receiver.Channel1]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][AileronInput]>
+            <[string8][Input][Receiver.Channel2]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][ElevatorInput]>
+            <[string8][Input][Receiver.Channel3]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][RudderInput]>
+            <[string8][Input][Receiver.Channel4]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][FlapInput]>
+            <[string8][Input][Receiver.Channel5]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][BrakeInput]>
+            <[string8][Input][Receiver.Channel6]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][GearInput]>
+            <[string8][Input][Receiver.Channel7]>
+        >
+        <[string8][object][receiveroutput]
+            <[string8][Name][SpoilerInput]>
+            <[string8][Input][Receiver.Channel8]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ThrottleTravel]>
+            <[string8][Input][ThrottleInput.Output]>
+            <[float64][Position][-1]>
+            <[float64][OutputSpeed][10]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][-1 0 1]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoThrottle]>
+            <[string8][Input][ThrottleTravel.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][-1]>
+            <[float64array][InputPosition][-1 -0.6 -0.4 -0.2 0.2 0.6 0.8 1]>
+            <[float64array][OutputPosition][-1 -0.6 -0.35034804 -0.14372702 0.19573817 0.61220912 0.7997541 1]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoElevator]>
+            <[string8][Input][ElevatorInput.Output]>
+            <[float64][Position][0]>
+            <[float64][OutputSpeed][7.85398163]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][-0.52359878 0 0.52359878]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoRudder]>
+            <[string8][Input][RudderInput.Output]>
+            <[float64][Position][0]>
+            <[float64][OutputSpeed][7.85398163]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0.52359878 0 -0.52359878]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoSteer]>
+            <[string8][Input][RudderInput.Output]>
+            <[float64][Position][0]>
+            <[float64][OutputSpeed][7.85398163]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0.52359878 0 -0.52359878]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoFlap]>
+            <[string8][Input][FlapInput.Output]>
+            <[float64][OutputSpeed][0.15271631]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0 0.30543262 0.61086524]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoSpoiler]>
+            <[string8][Input][SpoilerInput.Output]>
+            <[float64][OutputSpeed][2.0943951]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0 0.52359878 1.04719755]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][Elevator]>
+            <[string8][Body][ElevatorBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][Rudder]>
+            <[string8][Body][RudderBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoFrontGear]>
+            <[string8][Input][GearInput.Output]>
+            <[float64][OutputSpeed][0.5]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0 0.5 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][FrontGear]>
+            <[float64][Mass][0.3]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][Inertia][0.00183603 -0.00000001 0.00030873 -0.00000001 0.00187374 0.00000001 0.00030873 0.00000001 0.00013953]>
+            <[tmvector3d][R0][1.597118 0 -0.498334]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointFrontGear]>
+            <[string8][Body0][Fuselage]>
+            <[string8][Body1][FrontGear]>
+            <[tmvector3d][R0][1.5678 0 -0.3216]>
+            <[float64][Kfx][30000]>
+            <[float64][Kfy][30000]>
+            <[float64][Kfz][40000]>
+            <[float64][Dfx][30]>
+            <[float64][Dfy][30]>
+            <[float64][Dfz][50]>
+            <[float64][Ktx][165]>
+            <[float64][Kty][165]>
+            <[float64][Ktz][110]>
+            <[float64][Dtx][0.42]>
+            <[float64][Dty][0.42]>
+            <[float64][Dtz][0.105]>
+            <[float64][ForceMax][2500]>
+            <[float64][TorqueMax][600]>
+            <[string8][Rotation0Control][ServoFrontGear.Output]>
+            <[tmvector3d][Rotation0Axis][0 1 0]>
+            <[float64][Rotation0Angle][1.74532925]>
+            <[string8][Rotation1Control][ServoSteer.Output]>
+            <[tmvector3d][Rotation1Axis][0 0 1]>
+            <[float64][Rotation1Angle][1]>
+        >
+        <[string8][object][wheelhull]
+            <[string8][Name][NoseWheelHull]>
+            <[float64][K][35000]>
+            <[float64][D][110]>
+            <[float64][Radius][0.034]>
+            <[string8][Body][FrontGear]>
+            <[tmvector3d][R0][1.60763 0 -0.55795]>
+            <[string8][BrakeControl][BrakeInput.Output]>
+            <[float64][BrakeCoefficient][0.4]>
+            <[float64][RollingFrictionCoefficient][0.025]>
+            <[float64][LateralFrictionCoefficient][0.72]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoLeftGear]>
+            <[string8][Input][GearInput.Output]>
+            <[float64][OutputSpeed][0.5]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0 0.5 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][LeftGear]>
+            <[float64][Mass][0.3]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][Inertia][0.00227979 -0.00000001 0.00000002 -0.00000001 0.00208969 0.00073098 0.00000002 0.00073098 0.00039819]>
+            <[tmvector3d][R0][-0.10705 0.370876 -0.464538]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointLeftGear]>
+            <[string8][Body0][Fuselage]>
+            <[string8][Body1][LeftGear]>
+            <[tmvector3d][R0][-0.1052 0.30777 -0.2906]>
+            <[float64][Kfx][30000]>
+            <[float64][Kfy][30000]>
+            <[float64][Kfz][40000]>
+            <[float64][Dfx][30]>
+            <[float64][Dfy][30]>
+            <[float64][Dfz][50]>
+            <[float64][Ktx][165]>
+            <[float64][Kty][165]>
+            <[float64][Ktz][110]>
+            <[float64][Dtx][0.42]>
+            <[float64][Dty][0.42]>
+            <[float64][Dtz][0.115]>
+            <[float64][ForceMax][2500]>
+            <[float64][TorqueMax][600]>
+            <[string8][Rotation0Control][ServoLeftGear.Output]>
+            <[tmvector3d][Rotation0Axis][1 0 0]>
+            <[float64][Rotation0Angle][1.37881011]>
+        >
+        <[string8][object][wheelhull]
+            <[string8][Name][MainWheelLeftHull]>
+            <[float64][K][35000]>
+            <[float64][D][110]>
+            <[float64][Radius][0.06]>
+            <[string8][Body][LeftGear]>
+            <[tmvector3d][R0][-0.10705 0.4 -0.5316]>
+            <[string8][BrakeControl][BrakeInput.Output]>
+            <[float64][BrakeCoefficient][0.4]>
+            <[float64][RollingFrictionCoefficient][0.025]>
+            <[float64][LateralFrictionCoefficient][0.72]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoRightGear]>
+            <[string8][Input][GearInput.Output]>
+            <[float64][OutputSpeed][0.5]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0 0.5 1]>
+        >
+        <[string8][object][rigidbody]
+            <[string8][Name][RightGear]>
+            <[float64][Mass][0.3]>
+            <[tmvector3d][InertiaLength][0 0 0]>
+            <[tmmatrix3d][Inertia][0.00227978 0.00000001 0.00000002 0.00000001 0.00208968 -0.00073098 0.00000002 -0.00073098 0.00039819]>
+            <[tmvector3d][R0][-0.10705 -0.370876 -0.464538]>
+            <[tmmatrix3d][B0][1 0 0 0 1 0 0 0 1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointRightGear]>
+            <[string8][Body0][Fuselage]>
+            <[string8][Body1][RightGear]>
+            <[tmvector3d][R0][-0.1052 -0.30777 -0.2906]>
+            <[float64][Kfx][30000]>
+            <[float64][Kfy][30000]>
+            <[float64][Kfz][40000]>
+            <[float64][Dfx][30]>
+            <[float64][Dfy][30]>
+            <[float64][Dfz][50]>
+            <[float64][Ktx][165]>
+            <[float64][Kty][165]>
+            <[float64][Ktz][110]>
+            <[float64][Dtx][0.42]>
+            <[float64][Dty][0.42]>
+            <[float64][Dtz][0.115]>
+            <[float64][ForceMax][2500]>
+            <[float64][TorqueMax][600]>
+            <[string8][Rotation0Control][ServoRightGear.Output]>
+            <[tmvector3d][Rotation0Axis][1 0 0]>
+            <[float64][Rotation0Angle][-1.37881011]>
+        >
+        <[string8][object][wheelhull]
+            <[string8][Name][MainWheelRightHull]>
+            <[float64][K][35000]>
+            <[float64][D][110]>
+            <[float64][Radius][0.06]>
+            <[string8][Body][RightGear]>
+            <[tmvector3d][R0][-0.10705 -0.4 -0.5316]>
+            <[string8][BrakeControl][BrakeInput.Output]>
+            <[float64][BrakeCoefficient][0.4]>
+            <[float64][RollingFrictionCoefficient][0.025]>
+            <[float64][LateralFrictionCoefficient][0.72]>
+        >
+        <[string8][object][driveshaft]
+            <[string8][Name][LeftDriveShaft]>
+        >
+        <[string8][object][aeropropeller]
+            <[string8][Name][LeftPropeller]>
+            <[tmvector3d][R0][0.31695 0.8 -0.0016]>
+            <[tmvector3d][X0][1 0 0]>
+            <[tmvector3d][Y0][0 1 0]>
+            <[tmvector3d][Z0][0 0 1]>
+            <[string8][Body][LeftWing]>
+            <[string8][AddTorque][LeftDriveShaft.AddTorque]>
+            <[string8][EngineRotationSpeed][LeftDriveShaft.GetRotationSpeed]>
+            <[float64][Radius][0.2794]>
+            <[float64][Pitch][0.39937561]>
+            <[string8][DamageOnCrash][LeftEngine.Damage]>
+        >
+        <[string8][object][engineelectric]
+            <[string8][Name][LeftEngine]>
+            <[string8][ThrottleControl][ServoThrottle.Output]>
+            <[string8][RotationSpeed][LeftDriveShaft.GetRotationSpeed]>
+            <[float64][RotationInertia][0.00057774]>
+            <[string8][AddTorque][LeftDriveShaft.AddTorque]>
+            <[string8][AddInertia][LeftDriveShaft.AddInertia]>
+            <[float64][Ns][45.22848202]>
+            <[float64][U0][11]>
+            <[float64][I0][2]>
+            <[float64][Ri][0.05520573]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoLeftAileron]>
+            <[string8][Input][AileronInput.Output]>
+            <[float64][Position][0]>
+            <[float64][OutputSpeed][7.85398163]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][-0.52359878 0 0.52359878]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][AileronLeft]>
+            <[string8][Body][AileronLeftBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][FlapLeft]>
+            <[string8][Body][FlapLeftBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][AirbrakeLeft]>
+            <[string8][Body][AirbrakeLeftBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][driveshaft]
+            <[string8][Name][RightDriveShaft]>
+        >
+        <[string8][object][aeropropeller]
+            <[string8][Name][RightPropeller]>
+            <[tmvector3d][R0][0.31695 -0.8 -0.0016]>
+            <[tmvector3d][X0][-1 0 0]>
+            <[tmvector3d][Y0][0 -1 0]>
+            <[tmvector3d][Z0][0 0 1]>
+            <[string8][Body][RightWing]>
+            <[string8][AddTorque][RightDriveShaft.AddTorque]>
+            <[string8][EngineRotationSpeed][RightDriveShaft.GetRotationSpeed]>
+            <[float64][Radius][0.2794]>
+            <[float64][Pitch][-0.39937561]>
+            <[string8][DamageOnCrash][RightEngine.Damage]>
+        >
+        <[string8][object][engineelectric]
+            <[string8][Name][RightEngine]>
+            <[string8][ThrottleControl][ServoThrottle.Output]>
+            <[string8][RotationSpeed][RightDriveShaft.GetRotationSpeed]>
+            <[float64][RotationInertia][0.00057774]>
+            <[string8][AddTorque][RightDriveShaft.AddTorque]>
+            <[string8][AddInertia][RightDriveShaft.AddInertia]>
+            <[float64][Ns][45.22848202]>
+            <[float64][U0][11]>
+            <[float64][I0][2]>
+            <[float64][Ri][0.05520573]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][ServoRightAileron]>
+            <[string8][Input][AileronInput.Output]>
+            <[float64][Position][0]>
+            <[float64][OutputSpeed][7.85398163]>
+            <[float64array][InputPosition][-1 0 1]>
+            <[float64array][OutputPosition][0.52359878 0 -0.52359878]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][AileronRight]>
+            <[string8][Body][AileronRightBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][FlapRight]>
+            <[string8][Body][FlapRightBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][collisionhull]
+            <[string8][Geometry][AirbrakeRight]>
+            <[string8][Body][AirbrakeRightBody]>
+            <[float64][K][6500]>
+            <[float64][D][32]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][WingProfile]>
+            <[float64][Cl0][0.54906172]>
+            <[float64][Cd0][0.0137651]>
+            <[float64][Cm0][-0.00555759]>
+            <[float64][ClAlpha][6.50232212]>
+            <[float64][CdAlpha][0.05]>
+            <[float64][CmAlpha][3.32296233]>
+            <[float64][ClFlap][2.04999652]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][-0.15770279]>
+            <[float64][Cd0Base][0.12]>
+            <[float64][ClAlphaBase][3.1]>
+            <[float64][CdAlphaBase][2.11614114]>
+            <[float64][CmAlphaBase][1.46091473]>
+            <[float64][AttachedCenter][0.041116]>
+            <[float64][AttachedRange][0.04244377]>
+            <[float64][StallRange][0.38]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][MainStartProfile]>
+            <[float64][Cl0][0.54906172]>
+            <[float64][Cd0][0.0137651]>
+            <[float64][Cm0][-0.00555759]>
+            <[float64][ClAlpha][6.23613846]>
+            <[float64][CdAlpha][0.05]>
+            <[float64][CmAlpha][3.32296233]>
+            <[float64][ClFlap][2.04999652]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][-0.15770279]>
+            <[float64][Cd0Base][0.12]>
+            <[float64][ClAlphaBase][3.1]>
+            <[float64][CdAlphaBase][2.11614114]>
+            <[float64][CmAlphaBase][1.46091473]>
+            <[float64][AttachedCenter][0.041116]>
+            <[float64][AttachedRange][0.04244377]>
+            <[float64][StallRange][0.38]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][InnerRootProfile]>
+            <[float64][Cl0][0.54906172]>
+            <[float64][Cd0][0.0137651]>
+            <[float64][Cm0][-0.00555759]>
+            <[float64][ClAlpha][6.50232212]>
+            <[float64][CdAlpha][0.05]>
+            <[float64][CmAlpha][3.32296233]>
+            <[float64][ClFlap][2.04999652]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][-0.15770279]>
+            <[float64][Cd0Base][0.12]>
+            <[float64][ClAlphaBase][2.4]>
+            <[float64][CdAlphaBase][2.11614114]>
+            <[float64][CmAlphaBase][1.46091473]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][0.13089969]>
+            <[float64][StallRange][0.08726646]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][InnerEndProfile]>
+            <[float64][Cl0][0.54906172]>
+            <[float64][Cd0][0.0137651]>
+            <[float64][Cm0][-0.00555759]>
+            <[float64][ClAlpha][6.23613846]>
+            <[float64][CdAlpha][0.05]>
+            <[float64][CmAlpha][3.32296233]>
+            <[float64][ClFlap][2.04999652]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][-0.15770279]>
+            <[float64][Cd0Base][0.12]>
+            <[float64][ClAlphaBase][2.4]>
+            <[float64][CdAlphaBase][2.11614114]>
+            <[float64][CmAlphaBase][1.46091473]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][0.13089969]>
+            <[float64][StallRange][0.08726646]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][JunctionProfile]>
+            <[float64][Cl0][0.54906172]>
+            <[float64][Cd0][0.0137651]>
+            <[float64][Cm0][-0.00555759]>
+            <[float64][ClAlpha][4.10755651]>
+            <[float64][CdAlpha][0.05]>
+            <[float64][CmAlpha][3.32296233]>
+            <[float64][ClFlap][2.04999652]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][-0.15770279]>
+            <[float64][Cd0Base][0.12]>
+            <[float64][ClAlphaBase][3.1]>
+            <[float64][CdAlphaBase][2.11614114]>
+            <[float64][CmAlphaBase][1.46091473]>
+            <[float64][AttachedCenter][0.041116]>
+            <[float64][AttachedRange][0.04244377]>
+            <[float64][StallRange][0.38]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][WingTipProfile]>
+            <[float64][Cl0][0.54906172]>
+            <[float64][Cd0][0.0137651]>
+            <[float64][Cm0][-0.00555759]>
+            <[float64][ClAlpha][3.84048558]>
+            <[float64][CdAlpha][0.05]>
+            <[float64][CmAlpha][3.32296233]>
+            <[float64][ClFlap][2.04999652]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][-0.15770279]>
+            <[float64][Cd0Base][0.12]>
+            <[float64][ClAlphaBase][3.1]>
+            <[float64][CdAlphaBase][2.11614114]>
+            <[float64][CmAlphaBase][1.46091473]>
+            <[float64][AttachedCenter][0.041116]>
+            <[float64][AttachedRange][0.04244377]>
+            <[float64][StallRange][0.38]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][GearExposure]>
+            <[string8][Input][ServoFrontGear.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][1]>
+            <[float64array][InputPosition][0 0.5 1]>
+            <[float64array][OutputPosition][1 0.5 0]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][GearDrag]>
+            <[string8][Body][Fuselage]>
+            <[tmvector3d][R0][0.1678 0 -0.0016]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.06377551]>
+            <[float64][Cd][1]>
+            <[string8][Control][GearExposure.Output]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][FitFlap]>
+            <[string8][Input][ServoFlap.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][0 0.30543262 0.61086524]>
+            <[float64array][OutputPosition][-0 0.42118918 0.61086524]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][FitElevator]>
+            <[string8][Input][ServoElevator.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-0.52359878 -0.34906585 -0.17453293 0 0.17453293 0.34906585 0.52359878]>
+            <[float64array][OutputPosition][-0.53038682 -0.41240205 -0.29582605 -0 0.30513331 0.40961684 0.51681073]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][FitRudder]>
+            <[string8][Input][ServoRudder.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-0.52359878 -0.34906585 -0.17453293 0 0.17453293 0.34906585 0.52359878]>
+            <[float64array][OutputPosition][-0.52359878 -0.43758116 -0.2907086 -0 0.2907086 0.43758116 0.52359878]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][FitSpoiler]>
+            <[string8][Input][ServoSpoiler.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][0 0.17453293 0.34906585 0.52359878 0.6981317 0.87266463 1.04719755]>
+            <[float64array][OutputPosition][0 0.43663962 0.62867085 0.79529333 0.92682528 0.99961667 1.04719755]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][AirbrakeDrag]>
+            <[string8][Input][ServoSpoiler.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][0 0.17453293 0.34906585 0.52359878 0.6981317 0.87266463 1.04719755]>
+            <[float64array][OutputPosition][-0 0.00181557 0.15499199 0.36743875 0.62292297 0.83420653 1]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][LeftAileronDragMap]>
+            <[string8][Input][ServoLeftAileron.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-0.52359878 -0.34906585 -0.17453293 -0 0.17453293 0.34906585 0.52359878]>
+            <[float64array][OutputPosition][0.89704294 0.36320984 0.04194839 -0 0.23392426 0.62726782 1]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][LeftAileronDrag]>
+            <[string8][Body][LeftWing]>
+            <[tmvector3d][R0][-0.0462804 2.30115329 0.01534713]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.26903516]>
+            <[float64][Cd][0.1236248]>
+            <[string8][Control][LeftAileronDragMap.Output]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][LeftFlapDragMap]>
+            <[string8][Input][ServoFlap.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][0 0.30543262 0.61086524]>
+            <[float64array][OutputPosition][-0 0.41332597 1]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][LeftFlapDrag]>
+            <[string8][Body][LeftWing]>
+            <[tmvector3d][R0][0.00691924 1.18224273 0.01975006]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.62864217]>
+            <[float64][Cd][0.12780675]>
+            <[string8][Control][LeftFlapDragMap.Output]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][FitLeftAileron]>
+            <[string8][Input][ServoLeftAileron.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-0.52359878 -0.34906585 -0.17453293 -0 0.17453293 0.34906585 0.52359878]>
+            <[float64array][OutputPosition][-0.66329917 -0.52297068 -0.26696468 0 0.23938344 0.30420084 0.32942825]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][RightAileronDragMap]>
+            <[string8][Input][ServoRightAileron.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-0.52359878 -0.34906585 -0.17453293 0 0.17453293 0.34906585 0.52359878]>
+            <[float64array][OutputPosition][0.89704294 0.36320984 0.04194839 0 0.23392426 0.62726782 1]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][RightAileronDrag]>
+            <[string8][Body][RightWing]>
+            <[tmvector3d][R0][-0.0462804 -2.30115329 0.01534713]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.26903516]>
+            <[float64][Cd][0.1236248]>
+            <[string8][Control][RightAileronDragMap.Output]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][RightFlapDragMap]>
+            <[string8][Input][ServoFlap.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][0 0.30543262 0.61086524]>
+            <[float64array][OutputPosition][-0 0.41332597 1]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][RightFlapDrag]>
+            <[string8][Body][RightWing]>
+            <[tmvector3d][R0][0.00691924 -1.18224273 0.01975006]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.62864217]>
+            <[float64][Cd][0.12780675]>
+            <[string8][Control][RightFlapDragMap.Output]>
+        >
+        <[string8][object][servolinear]
+            <[string8][Name][FitRightAileron]>
+            <[string8][Input][ServoRightAileron.Output]>
+            <[float64][OutputSpeed][30]>
+            <[float64][Position][0]>
+            <[float64array][InputPosition][-0.52359878 -0.34906585 -0.17453293 0 0.17453293 0.34906585 0.52359878]>
+            <[float64array][OutputPosition][-0.66329917 -0.52297068 -0.26696468 -0 0.23938344 0.30420084 0.32942825]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][TailProfile]>
+            <[float64][Cl0][0]>
+            <[float64][Cd0][0.011]>
+            <[float64][Cm0][0]>
+            <[float64][ClAlpha][2.96496403]>
+            <[float64][CdAlpha][0.34]>
+            <[float64][CmAlpha][0]>
+            <[float64][ClFlap][1.04418383]>
+            <[float64][CdFlap][0.2373733]>
+            <[float64][CmFlap][0.02220694]>
+            <[float64][Cd0Base][0.01]>
+            <[float64][ClAlphaBase][2.1]>
+            <[float64][CdAlphaBase][1.8]>
+            <[float64][CmAlphaBase][-0.42]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][0.24]>
+            <[float64][StallRange][0.14]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][FinProfile]>
+            <[float64][Cl0][0]>
+            <[float64][Cd0][0.012]>
+            <[float64][Cm0][0]>
+            <[float64][ClAlpha][0.54098864]>
+            <[float64][CdAlpha][0.34]>
+            <[float64][CmAlpha][0]>
+            <[float64][ClFlap][0.39781296]>
+            <[float64][CdFlap][0.2272715]>
+            <[float64][CmFlap][0.12609449]>
+            <[float64][Cd0Base][0.01]>
+            <[float64][ClAlphaBase][0.60373287]>
+            <[float64][CdAlphaBase][1.8]>
+            <[float64][CmAlphaBase][-0.42]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][0.14240997]>
+            <[float64][StallRange][0.12193209]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][FinTipProfile]>
+            <[float64][Cl0][0]>
+            <[float64][Cd0][0.012]>
+            <[float64][Cm0][0]>
+            <[float64][ClAlpha][4.14757954]>
+            <[float64][CdAlpha][0.34]>
+            <[float64][CmAlpha][0]>
+            <[float64][ClFlap][1.8828715]>
+            <[float64][CdFlap][0.2272715]>
+            <[float64][CmFlap][0.12609449]>
+            <[float64][Cd0Base][0.01]>
+            <[float64][ClAlphaBase][2.49039811]>
+            <[float64][CdAlphaBase][1.8]>
+            <[float64][CmAlphaBase][-0.42]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][0.14240997]>
+            <[float64][StallRange][0.12193209]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][SpoilerProfile]>
+            <[float64][Cl0][0]>
+            <[float64][Cd0][0]>
+            <[float64][Cm0][0]>
+            <[float64][ClAlpha][0]>
+            <[float64][CdAlpha][0]>
+            <[float64][CmAlpha][0]>
+            <[float64][ClFlap][-4.28738207]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][0.9417763]>
+            <[float64][Cd0Base][0.01]>
+            <[float64][ClAlphaBase][2.1]>
+            <[float64][CdAlphaBase][1.8]>
+            <[float64][CmAlphaBase][-0.42]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][1.5]>
+            <[float64][StallRange][0.14]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][LeftInnerAero]>
+            <[string8][Body][LeftWing]>
+            <[string8][DownWashInput][LeftInnerAero.DownWashMean]>
+            <[float64][DownWashPercentage][1]>
+            <[float64][GroundEffectFactor][1]>
+            <[float64][GroundEffectScale][1]>
+            <[list_float64][StationY][0 0.3]>
+            <[list_float64][StationLE][0.1988 0.17848]>
+            <[list_float64][StationTE][-0.3412 -0.33678]>
+            <[list_float64][StationZ][0.0234 0.02322]>
+            <[list_float64][StationIncidence][0 0]>
+            <[float64array][StationFlapFraction][0 0]>
+            <[list_uint32][StationFlap][0 0]>
+            <[float64][AspectRatioMultiplier][25.80162498]>
+            <[string8][AirfoilRoot][InnerRootProfile]>
+            <[string8][AirfoilTip][InnerEndProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][LeftWingAero]>
+            <[string8][Body][LeftWing]>
+            <[string8][Flap0Control][FitLeftAileron.Output]>
+            <[string8][Flap1Control][FitFlap.Output]>
+            <[string8][DownWashInput][LeftWingAero.DownWashMean]>
+            <[float64][DownWashPercentage][1]>
+            <[float64][GroundEffectFactor][1]>
+            <[float64][GroundEffectScale][1]>
+            <[list_float64][StationY][0.3 0.5 0.8 1.05 1.3 1.55 1.8 1.93 2.05 2.3 2.55 2.699]>
+            <[list_float64][StationLE][0.17848 0.164704 0.13976 0.12741 0.11045 0.0935 0.07658 0.067142 0.05843 0.04148 0.02454 0.01444636]>
+            <[list_float64][StationTE][-0.33678 -0.334052 -0.32996 -0.32655 -0.32314 -0.31973 -0.31632 -0.3145468 -0.31291 -0.3095 -0.3061 -0.30405364]>
+            <[list_float64][StationZ][0.02322 0.022428 0.02125 0.02027 0.01929 0.01831 0.01732 0.0168052 0.01633 0.01535 0.01437 0.0138]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0 0.29540433 0.30160878 0.30620247 0.31287641 0.3202089 0.32655623 0.36534698 0.37389246 0.38622693 0.39716184 0]>
+            <[list_uint32][StationFlap][0 2 2 2 2 2 2 1 1 1 1 0]>
+            <[float64][AspectRatioMultiplier][2.54670204]>
+            <[string8][AirfoilRoot][MainStartProfile]>
+            <[string8][AirfoilTip][JunctionProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][LeftTipAero]>
+            <[string8][Body][LeftTip]>
+            <[string8][DownWashInput][LeftTipAero.DownWashMean]>
+            <[float64][DownWashPercentage][1]>
+            <[float64][GroundEffectFactor][1]>
+            <[float64][GroundEffectScale][1]>
+            <[list_float64][StationY][2.699 2.725 2.75 2.775 2.8 2.825 2.85 2.875 2.9 2.925 2.95 2.975 2.99 3]>
+            <[list_float64][StationLE][0.01444636 0.01127892 0.00263898 -0.00942668 -0.02418 -0.04172371 -0.06113016 -0.08218941 -0.10426498 -0.1280649 -0.15286082 -0.17831675 -0.1939079 -0.20405]>
+            <[list_float64][StationTE][-0.30405364 -0.30384258 -0.30381299 -0.30389599 -0.30403 -0.30411899 -0.30419103 -0.3042029 -0.30419409 -0.30415449 -0.30405803 -0.30388352 -0.30377579 -0.23487]>
+            <[list_float64][StationZ][0.0138 0.01415235 0.01536346 0.01744855 0.02032 0.02398149 0.02831519 0.03322965 0.03866192 0.04453885 0.05076081 0.05723333 0.06122587 0.05777]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[list_uint32][StationFlap][0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[float64][AspectRatioMultiplier][11.26998168]>
+            <[string8][AirfoilRoot][JunctionProfile]>
+            <[string8][AirfoilTip][WingTipProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][LeftTailAero]>
+            <[string8][Body][Tail]>
+            <[string8][Flap0Control][FitElevator.Output]>
+            <[list_float64][StationY][0 0.2 0.4 0.56 0.624 0.65]>
+            <[list_float64][StationLE][-2.5722 -2.5972 -2.6232 -2.6422 -2.6502 -2.6922]>
+            <[list_float64][StationTE][-2.97405 -2.97405 -2.97405 -2.97405 -2.97405 -2.8742]>
+            <[list_float64][StationZ][0.9984 0.9984 0.9984 0.9984 0.9984 0.9984]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0.31 0.31 0.31 0.31 0.31 0.31]>
+            <[list_uint32][StationFlap][1 1 1 1 1 1]>
+            <[float64][AspectRatioMultiplier][2]>
+            <[string8][AirfoilRoot][TailProfile]>
+            <[string8][AirfoilTip][TailProfile]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][LeftAirbrake]>
+            <[string8][Body][AirbrakeLeftBody]>
+            <[tmvector3d][R0][-0.17832 1.21502 0.02755]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.10801092]>
+            <[float64][Cd][0.97610518]>
+            <[string8][Control][AirbrakeDrag.Output]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][LeftSpoilerAero]>
+            <[string8][Body][LeftWing]>
+            <[string8][Flap0Control][FitSpoiler.Output]>
+            <[list_float64][StationY][0.5 0.8 1.05 1.3 1.55 1.8 1.93]>
+            <[list_float64][StationLE][0.115 0.115 0.115 0.115 0.115 0.115 0.115]>
+            <[list_float64][StationTE][-0.105 -0.105 -0.105 -0.105 -0.105 -0.105 -0.105]>
+            <[list_float64][StationZ][0.028 0.028 0.028 0.028 0.028 0.028 0.028]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0.3 0.3 0.3 0.3 0.3 0.3 0.3]>
+            <[list_uint32][StationFlap][1 1 1 1 1 1 1]>
+            <[float64][AspectRatioMultiplier][2]>
+            <[string8][AirfoilRoot][SpoilerProfile]>
+            <[string8][AirfoilTip][SpoilerProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][RightInnerAero]>
+            <[string8][Body][RightWing]>
+            <[string8][DownWashInput][RightInnerAero.DownWashMean]>
+            <[float64][DownWashPercentage][1]>
+            <[float64][GroundEffectFactor][1]>
+            <[float64][GroundEffectScale][1]>
+            <[list_float64][StationY][-0.3 -0]>
+            <[list_float64][StationLE][0.17848 0.1988]>
+            <[list_float64][StationTE][-0.33678 -0.3412]>
+            <[list_float64][StationZ][0.02322 0.0234]>
+            <[list_float64][StationIncidence][0 0]>
+            <[float64array][StationFlapFraction][0 0]>
+            <[list_uint32][StationFlap][0 0]>
+            <[float64][AspectRatioMultiplier][25.80162498]>
+            <[string8][AirfoilRoot][InnerRootProfile]>
+            <[string8][AirfoilTip][InnerEndProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][RightWingAero]>
+            <[string8][Body][RightWing]>
+            <[string8][Flap0Control][FitRightAileron.Output]>
+            <[string8][Flap1Control][FitFlap.Output]>
+            <[string8][DownWashInput][RightWingAero.DownWashMean]>
+            <[float64][DownWashPercentage][1]>
+            <[float64][GroundEffectFactor][1]>
+            <[float64][GroundEffectScale][1]>
+            <[list_float64][StationY][-2.699 -2.55 -2.3 -2.05 -1.93 -1.8 -1.55 -1.3 -1.05 -0.8 -0.5 -0.3]>
+            <[list_float64][StationLE][0.01444636 0.02454 0.04148 0.05843 0.067142 0.07658 0.0935 0.11045 0.12741 0.13976 0.164704 0.17848]>
+            <[list_float64][StationTE][-0.30405364 -0.3061 -0.3095 -0.31291 -0.3145468 -0.31632 -0.31973 -0.32314 -0.32655 -0.32996 -0.334052 -0.33678]>
+            <[list_float64][StationZ][0.0138 0.01437 0.01535 0.01633 0.0168052 0.01732 0.01831 0.01929 0.02027 0.02125 0.022428 0.02322]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0.39716184 0.38622693 0.37389246 0.36534698 0.32655623 0.3202089 0.31287641 0.30620247 0.30160878 0.29540433 0 0]>
+            <[list_uint32][StationFlap][1 1 1 1 2 2 2 2 2 2 0 0]>
+            <[float64][AspectRatioMultiplier][2.54670204]>
+            <[string8][AirfoilRoot][MainStartProfile]>
+            <[string8][AirfoilTip][JunctionProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][RightTipAero]>
+            <[string8][Body][RightTip]>
+            <[string8][DownWashInput][RightTipAero.DownWashMean]>
+            <[float64][DownWashPercentage][1]>
+            <[float64][GroundEffectFactor][1]>
+            <[float64][GroundEffectScale][1]>
+            <[list_float64][StationY][-3 -2.99 -2.975 -2.95 -2.925 -2.9 -2.875 -2.85 -2.825 -2.8 -2.775 -2.75 -2.725 -2.699]>
+            <[list_float64][StationLE][-0.20405 -0.1939079 -0.17831675 -0.15286082 -0.1280649 -0.10426498 -0.08218941 -0.06113016 -0.04172371 -0.02418 -0.00942668 0.00263898 0.01127892 0.01444636]>
+            <[list_float64][StationTE][-0.23487 -0.30377579 -0.30388352 -0.30405803 -0.30415449 -0.30419409 -0.3042029 -0.30419103 -0.30411899 -0.30403 -0.30389599 -0.30381299 -0.30384258 -0.30405364]>
+            <[list_float64][StationZ][0.05777 0.06122587 0.05723333 0.05076081 0.04453885 0.03866192 0.03322965 0.02831519 0.02398149 0.02032 0.01744855 0.01536346 0.01415235 0.0138]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[list_uint32][StationFlap][0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[float64][AspectRatioMultiplier][11.26998168]>
+            <[string8][AirfoilRoot][JunctionProfile]>
+            <[string8][AirfoilTip][WingTipProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][RightTailAero]>
+            <[string8][Body][Tail]>
+            <[string8][Flap0Control][FitElevator.Output]>
+            <[list_float64][StationY][-0.65 -0.624 -0.56 -0.4 -0.2 -0]>
+            <[list_float64][StationLE][-2.6922 -2.6502 -2.6422 -2.6232 -2.5972 -2.5722]>
+            <[list_float64][StationTE][-2.8742 -2.97405 -2.97405 -2.97405 -2.97405 -2.97405]>
+            <[list_float64][StationZ][0.9984 0.9984 0.9984 0.9984 0.9984 0.9984]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0.31 0.31 0.31 0.31 0.31 0.31]>
+            <[list_uint32][StationFlap][1 1 1 1 1 1]>
+            <[float64][AspectRatioMultiplier][2]>
+            <[string8][AirfoilRoot][TailProfile]>
+            <[string8][AirfoilTip][TailProfile]>
+        >
+        <[string8][object][airbrake]
+            <[string8][Name][RightAirbrake]>
+            <[string8][Body][AirbrakeRightBody]>
+            <[tmvector3d][R0][-0.17832 -1.21502 0.02755]>
+            <[tmvector3d][X0][1 0 0]>
+            <[float64][Area][0.10801092]>
+            <[float64][Cd][0.97610518]>
+            <[string8][Control][AirbrakeDrag.Output]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][RightSpoilerAero]>
+            <[string8][Body][RightWing]>
+            <[string8][Flap0Control][FitSpoiler.Output]>
+            <[list_float64][StationY][-1.93 -1.8 -1.55 -1.3 -1.05 -0.8 -0.5]>
+            <[list_float64][StationLE][0.115 0.115 0.115 0.115 0.115 0.115 0.115]>
+            <[list_float64][StationTE][-0.105 -0.105 -0.105 -0.105 -0.105 -0.105 -0.105]>
+            <[list_float64][StationZ][0.028 0.028 0.028 0.028 0.028 0.028 0.028]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0.3 0.3 0.3 0.3 0.3 0.3 0.3]>
+            <[list_uint32][StationFlap][1 1 1 1 1 1 1]>
+            <[float64][AspectRatioMultiplier][2]>
+            <[string8][AirfoilRoot][SpoilerProfile]>
+            <[string8][AirfoilTip][SpoilerProfile]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][FinAero]>
+            <[string8][Body][Tail]>
+            <[string8][Flap0Control][FitRudder.Output]>
+            <[list_float64][StationY][0 0 0 0 0 0]>
+            <[list_float64][StationLE][-2.4822 -2.3722 -2.4067 -2.4782 -2.5502 -2.5702]>
+            <[list_float64][StationTE][-2.93405 -2.9342 -2.9072 -2.8772 -2.8422 -2.8292]>
+            <[list_float64][StationZ][-0.2186 -0.0016 0.2984 0.5984 0.8984 0.9724]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0.33 0.33 0.33 0.33 0.33 0.33]>
+            <[list_uint32][StationFlap][1 1 1 1 1 1]>
+            <[float64][AspectRatioMultiplier][1]>
+            <[string8][AirfoilRoot][FinProfile]>
+            <[string8][AirfoilTip][FinTipProfile]>
+        >
+        <[string8][object][airfoil]
+            <[string8][Name][NoseSideProfile]>
+            <[float64][Cl0][0]>
+            <[float64][Cd0][0]>
+            <[float64][Cm0][0]>
+            <[float64][ClAlpha][3.78385989]>
+            <[float64][CdAlpha][0]>
+            <[float64][CmAlpha][0]>
+            <[float64][ClFlap][0]>
+            <[float64][CdFlap][0]>
+            <[float64][CmFlap][0]>
+            <[float64][Cd0Base][0.01]>
+            <[float64][ClAlphaBase][3.61413063]>
+            <[float64][CdAlphaBase][0]>
+            <[float64][CmAlphaBase][-0.42]>
+            <[float64][AttachedCenter][0]>
+            <[float64][AttachedRange][0.13962634]>
+            <[float64][StallRange][0.36]>
+            <[float64][AttachedCenterFlap][-0.1]>
+            <[float64][ClFlapBase][0.7]>
+        >
+        <[string8][object][aerowing]
+            <[string8][Name][NoseSideAero]>
+            <[string8][Body][Fuselage]>
+            <[list_float64][StationY][0 0 0 0 0 0 0]>
+            <[list_float64][StationLE][1.86 2.0678 2.2278 2.2658 2.2278 2.0678 1.86]>
+            <[list_float64][StationTE][1.7678 1.7678 1.7678 1.7678 1.7678 1.7678 1.7678]>
+            <[list_float64][StationZ][-0.2716 -0.1916 -0.0976 -0.0016 0.0944 0.1884 0.2684]>
+            <[list_float64][StationIncidence][0 0 0 0 0 0 0]>
+            <[float64array][StationFlapFraction][0 0 0 0 0 0 0]>
+            <[list_uint32][StationFlap][0 0 0 0 0 0 0]>
+            <[float64][AspectRatioMultiplier][1]>
+            <[string8][AirfoilRoot][NoseSideProfile]>
+            <[string8][AirfoilTip][NoseSideProfile]>
+        >
+        <[string8][object][aerofuselage]
+            <[string8][Name][FuselageAero]>
+            <[string8][Body][Fuselage]>
+            <[list_float64][StationX][2.2658 2.2278 2.0678 1.7678 1.3678 0.9678 0.5678 0.1678 -0.2322 -0.6322 -1.0322 -1.4322 -1.8322 -2.2322 -2.5322 -2.7822]>
+            <[list_float64][StationY][0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]>
+            <[list_float64][StationZ][-0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016 -0.0016]>
+            <[list_float64][StationWidth][0.002 0.192 0.38 0.616 0.79 0.88 0.916 0.918 0.888 0.828 0.73 0.602 0.448 0.278 0.134 0.042]>
+            <[list_float64][StationHeight][0.002 0.192 0.38 0.616 0.79 0.88 0.916 0.918 0.888 0.828 0.73 0.602 0.448 0.278 0.134 0.042]>
+            <[float64][Cdx][0.034]>
+            <[float64][Cdy][0.45]>
+            <[float64][Cdz][0.45]>
+            <[float64][Cly][0]>
+            <[float64][Clz][0.12]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointTail]>
+            <[string8][Body0][Fuselage]>
+            <[string8][Body1][Tail]>
+            <[tmvector3d][R0][-1.4 0 0]>
+            <[float64][ForceMax][1400]>
+            <[float64][TorqueMax][480]>
+            <[float64][Kfx][85000]>
+            <[float64][Dfx][287.43694961]>
+            <[float64][Ktx][2100]>
+            <[float64][Dtx][15.24834417]>
+            <[float64][Kfy][85000]>
+            <[float64][Dfy][287.43694961]>
+            <[float64][Kty][21000]>
+            <[float64][Dty][119.1317741]>
+            <[float64][Kfz][85000]>
+            <[float64][Dfz][287.43694961]>
+            <[float64][Ktz][4800]>
+            <[float64][Dtz][48.37019247]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointElevatorBody]>
+            <[string8][Body0][Tail]>
+            <[string8][Body1][ElevatorBody]>
+            <[tmvector3d][R0][-2.85931 0 0.99841]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][5000]>
+            <[float64][Dfx][24.64751509]>
+            <[float64][Ktx][310]>
+            <[float64][Dtx][1.78971241]>
+            <[float64][Kfy][5000]>
+            <[float64][Dfy][24.64751509]>
+            <[float64][Kty][12]>
+            <[float64][Dty][0.02626301]>
+            <[float64][Kfz][5000]>
+            <[float64][Dfz][24.64751509]>
+            <[float64][Ktz][310]>
+            <[float64][Dtz][1.79429617]>
+            <[string8][Rotation0Control][ServoElevator.Output]>
+            <[tmvector3d][Rotation0Axis][0 1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointRudderBody]>
+            <[string8][Body0][Tail]>
+            <[string8][Body1][RudderBody]>
+            <[tmvector3d][R0][-2.76509 0 0.376785]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][6666.66666667]>
+            <[float64][Dfx][32.86335345]>
+            <[float64][Ktx][350]>
+            <[float64][Dtx][1.99912527]>
+            <[float64][Kfy][6666.66666667]>
+            <[float64][Dfy][32.86335345]>
+            <[float64][Kty][350]>
+            <[float64][Dty][2.01108797]>
+            <[float64][Kfz][6666.66666667]>
+            <[float64][Dfz][32.86335345]>
+            <[float64][Ktz][23]>
+            <[float64][Dtz][0.05840964]>
+            <[string8][Rotation0Control][ServoRudder.Output]>
+            <[tmvector3d][Rotation0Axis][0 0 1]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointLeftWing]>
+            <[string8][Body0][Fuselage]>
+            <[string8][Body1][LeftWing]>
+            <[tmvector3d][R0][0.04 0.48 0.023]>
+            <[float64][ForceMax][4200]>
+            <[float64][TorqueMax][2400]>
+            <[float64][Kfx][105000]>
+            <[float64][Dfx][300.25489172]>
+            <[float64][Ktx][14500]>
+            <[float64][Dtx][103.08748654]>
+            <[float64][Kfy][105000]>
+            <[float64][Dfy][300.25489172]>
+            <[float64][Kty][6000]>
+            <[float64][Dty][9.99490696]>
+            <[float64][Kfz][105000]>
+            <[float64][Dfz][300.25489172]>
+            <[float64][Ktz][6000]>
+            <[float64][Dtz][68.33916671]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointLeftTip]>
+            <[string8][Body0][LeftWing]>
+            <[string8][Body1][LeftTip]>
+            <[tmvector3d][R0][-0.088 2.7 0.016]>
+            <[float64][ForceMax][600]>
+            <[float64][TorqueMax][140]>
+            <[float64][Kfx][9500]>
+            <[float64][Dfx][28.42490106]>
+            <[float64][Ktx][125]>
+            <[float64][Dtx][0.23797059]>
+            <[float64][Kfy][9500]>
+            <[float64][Dfy][28.42490106]>
+            <[float64][Kty][255]>
+            <[float64][Dty][0.36344188]>
+            <[float64][Kfz][9500]>
+            <[float64][Dfz][28.42490106]>
+            <[float64][Ktz][130]>
+            <[float64][Dtz][0.35013597]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointAileronLeftBody]>
+            <[string8][Body0][LeftWing]>
+            <[string8][Body1][AileronLeftBody]>
+            <[tmvector3d][R0][-0.17617 2.315 0.01357]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][5000]>
+            <[float64][Dfx][24.64751509]>
+            <[float64][Ktx][180]>
+            <[float64][Dtx][0.91804196]>
+            <[float64][Kfy][5000]>
+            <[float64][Dfy][24.64751509]>
+            <[float64][Kty][16]>
+            <[float64][Dty][0.03526201]>
+            <[float64][Kfz][5000]>
+            <[float64][Dfz][24.64751509]>
+            <[float64][Ktz][180]>
+            <[float64][Dtz][0.92493819]>
+            <[string8][Rotation0Control][ServoLeftAileron.Output]>
+            <[tmvector3d][Rotation0Axis][0 1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointFlapLeftBody]>
+            <[string8][Body0][LeftWing]>
+            <[string8][Body1][FlapLeftBody]>
+            <[tmvector3d][R0][-0.18896 1.2147 0.0107]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][13333.33333333]>
+            <[float64][Dfx][65.7267069]>
+            <[float64][Ktx][530]>
+            <[float64][Dtx][4.79204588]>
+            <[float64][Kfy][13333.33333333]>
+            <[float64][Dfy][65.7267069]>
+            <[float64][Kty][44]>
+            <[float64][Dty][0.10364607]>
+            <[float64][Kfz][13333.33333333]>
+            <[float64][Dfz][65.7267069]>
+            <[float64][Ktz][530]>
+            <[float64][Dtz][4.8047769]>
+            <[string8][Rotation0Control][ServoFlap.Output]>
+            <[tmvector3d][Rotation0Axis][0 1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointAirbrakeLeftBody]>
+            <[string8][Body0][LeftWing]>
+            <[string8][Body1][AirbrakeLeftBody]>
+            <[tmvector3d][R0][-0.17832 1.21502 0.02755]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][6666.66666667]>
+            <[float64][Dfx][32.86335345]>
+            <[float64][Ktx][305]>
+            <[float64][Dtx][2.56928354]>
+            <[float64][Kfy][6666.66666667]>
+            <[float64][Dfy][32.86335345]>
+            <[float64][Kty][8]>
+            <[float64][Dty][0.01771267]>
+            <[float64][Kfz][6666.66666667]>
+            <[float64][Dfz][32.86335345]>
+            <[float64][Ktz][305]>
+            <[float64][Dtz][2.57140699]>
+            <[string8][Rotation0Control][ServoSpoiler.Output]>
+            <[tmvector3d][Rotation0Axis][0 -1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointRightWing]>
+            <[string8][Body0][Fuselage]>
+            <[string8][Body1][RightWing]>
+            <[tmvector3d][R0][0.04 -0.48 0.023]>
+            <[float64][ForceMax][4200]>
+            <[float64][TorqueMax][2400]>
+            <[float64][Kfx][105000]>
+            <[float64][Dfx][300.25489172]>
+            <[float64][Ktx][14500]>
+            <[float64][Dtx][103.08748654]>
+            <[float64][Kfy][105000]>
+            <[float64][Dfy][300.25489172]>
+            <[float64][Kty][6000]>
+            <[float64][Dty][9.99490696]>
+            <[float64][Kfz][105000]>
+            <[float64][Dfz][300.25489172]>
+            <[float64][Ktz][6000]>
+            <[float64][Dtz][68.33916671]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointRightTip]>
+            <[string8][Body0][RightWing]>
+            <[string8][Body1][RightTip]>
+            <[tmvector3d][R0][-0.088 -2.7 0.016]>
+            <[float64][ForceMax][600]>
+            <[float64][TorqueMax][140]>
+            <[float64][Kfx][9500]>
+            <[float64][Dfx][28.42490106]>
+            <[float64][Ktx][125]>
+            <[float64][Dtx][0.23797059]>
+            <[float64][Kfy][9500]>
+            <[float64][Dfy][28.42490106]>
+            <[float64][Kty][255]>
+            <[float64][Dty][0.36344188]>
+            <[float64][Kfz][9500]>
+            <[float64][Dfz][28.42490106]>
+            <[float64][Ktz][130]>
+            <[float64][Dtz][0.35013597]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointAileronRightBody]>
+            <[string8][Body0][RightWing]>
+            <[string8][Body1][AileronRightBody]>
+            <[tmvector3d][R0][-0.17617 -2.315 0.01357]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][5000]>
+            <[float64][Dfx][24.64751509]>
+            <[float64][Ktx][180]>
+            <[float64][Dtx][0.91804196]>
+            <[float64][Kfy][5000]>
+            <[float64][Dfy][24.64751509]>
+            <[float64][Kty][16]>
+            <[float64][Dty][0.03526201]>
+            <[float64][Kfz][5000]>
+            <[float64][Dfz][24.64751509]>
+            <[float64][Ktz][180]>
+            <[float64][Dtz][0.92493819]>
+            <[string8][Rotation0Control][ServoRightAileron.Output]>
+            <[tmvector3d][Rotation0Axis][0 1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointFlapRightBody]>
+            <[string8][Body0][RightWing]>
+            <[string8][Body1][FlapRightBody]>
+            <[tmvector3d][R0][-0.18896 -1.2147 0.0107]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][13333.33333333]>
+            <[float64][Dfx][65.7267069]>
+            <[float64][Ktx][530]>
+            <[float64][Dtx][4.79204588]>
+            <[float64][Kfy][13333.33333333]>
+            <[float64][Dfy][65.7267069]>
+            <[float64][Kty][44]>
+            <[float64][Dty][0.10364607]>
+            <[float64][Kfz][13333.33333333]>
+            <[float64][Dfz][65.7267069]>
+            <[float64][Ktz][530]>
+            <[float64][Dtz][4.8047769]>
+            <[string8][Rotation0Control][ServoFlap.Output]>
+            <[tmvector3d][Rotation0Axis][0 1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+        <[string8][object][jointlinear]
+            <[string8][Name][JointAirbrakeRightBody]>
+            <[string8][Body0][RightWing]>
+            <[string8][Body1][AirbrakeRightBody]>
+            <[tmvector3d][R0][-0.17832 -1.21502 0.02755]>
+            <[float64][ForceMax][360]>
+            <[float64][TorqueMax][85]>
+            <[float64][Kfx][6666.66666667]>
+            <[float64][Dfx][32.86335345]>
+            <[float64][Ktx][305]>
+            <[float64][Dtx][2.56928036]>
+            <[float64][Kfy][6666.66666667]>
+            <[float64][Dfy][32.86335345]>
+            <[float64][Kty][8]>
+            <[float64][Dty][0.01771267]>
+            <[float64][Kfz][6666.66666667]>
+            <[float64][Dfz][32.86335345]>
+            <[float64][Ktz][305]>
+            <[float64][Dtz][2.57140381]>
+            <[string8][Rotation0Control][ServoSpoiler.Output]>
+            <[tmvector3d][Rotation0Axis][0 -1 0]>
+            <[float64][Rotation0Angle][1]>
+        >
+    >
+    <[int32][graphics][0]
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][Tail]>
+            <[string8][GeometryList][Fuselage Fuselage01 Fuselage1 Fuselage14]>
+            <[uint32][PositionID][Tail.R]>
+            <[uint32][OrientationID][Tail.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][Fuselage]>
+            <[string8][GeometryList][Fuselage2 Fuselage3 Fuselage4 Fuselage5 Fuselage6 Fuselage7 Fuselage8 Fuselage9 Fuselage10 Fuselage11]>
+            <[uint32][PositionID][Fuselage.R]>
+            <[uint32][OrientationID][Fuselage.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][LeftWing]>
+            <[string8][GeometryList][Fuselage12]>
+            <[uint32][PositionID][LeftWing.R]>
+            <[uint32][OrientationID][LeftWing.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][RightWing]>
+            <[string8][GeometryList][Fuselage13]>
+            <[uint32][PositionID][RightWing.R]>
+            <[uint32][OrientationID][RightWing.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][LeftTip]>
+            <[string8][GeometryList][LeftTip]>
+            <[uint32][PositionID][LeftTip.R]>
+            <[uint32][OrientationID][LeftTip.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][RightTip]>
+            <[string8][GeometryList][RightTip]>
+            <[uint32][PositionID][RightTip.R]>
+            <[uint32][OrientationID][RightTip.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][Elevator]>
+            <[string8][GeometryList][Elevator]>
+            <[uint32][PositionID][ElevatorBody.R]>
+            <[uint32][OrientationID][ElevatorBody.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][Rudder]>
+            <[string8][GeometryList][Rudder]>
+            <[uint32][PositionID][RudderBody.R]>
+            <[uint32][OrientationID][RudderBody.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][FrontGear]>
+            <[string8][GeometryList][FrontGear]>
+            <[uint32][PositionID][FrontGear.R]>
+            <[uint32][OrientationID][FrontGear.Q]>
+        >
+        <[string8][object][rotatingbodygraphics]
+            <[string8][Name][NoseWheel]>
+            <[string8][GeometryList][NoseWheel]>
+            <[uint32][PositionID][FrontGear.R]>
+            <[uint32][OrientationID][FrontGear.Q]>
+            <[uint32][AngleID][NoseWheelHull.RotationAngle]>
+            <[tmvector3f][Axis][0 1 0]>
+            <[tmvector3f][Pivot][1.60763 0 -0.55795]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][LeftGear]>
+            <[string8][GeometryList][MainGearLeft]>
+            <[uint32][PositionID][LeftGear.R]>
+            <[uint32][OrientationID][LeftGear.Q]>
+        >
+        <[string8][object][rotatingbodygraphics]
+            <[string8][Name][MainWheelLeft]>
+            <[string8][GeometryList][MainWheelLeft]>
+            <[uint32][PositionID][LeftGear.R]>
+            <[uint32][OrientationID][LeftGear.Q]>
+            <[uint32][AngleID][MainWheelLeftHull.RotationAngle]>
+            <[tmvector3f][Axis][0 1 0]>
+            <[tmvector3f][Pivot][-0.10705 0.4 -0.5316]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][RightGear]>
+            <[string8][GeometryList][MainGearRight]>
+            <[uint32][PositionID][RightGear.R]>
+            <[uint32][OrientationID][RightGear.Q]>
+        >
+        <[string8][object][rotatingbodygraphics]
+            <[string8][Name][MainWheelRight]>
+            <[string8][GeometryList][MainWheelRight]>
+            <[uint32][PositionID][RightGear.R]>
+            <[uint32][OrientationID][RightGear.Q]>
+            <[uint32][AngleID][MainWheelRightHull.RotationAngle]>
+            <[tmvector3f][Axis][0 1 0]>
+            <[tmvector3f][Pivot][-0.10705 -0.4 -0.5316]>
+        >
+        <[string8][object][rotatingbodygraphics]
+            <[string8][Name][LeftPropeller]>
+            <[string8][GeometryList][PropellerLeft]>
+            <[uint32][PositionID][LeftWing.R]>
+            <[uint32][OrientationID][LeftWing.Q]>
+            <[uint32][AngleID][LeftPropeller.RotationAngle]>
+            <[tmvector3f][Axis][1 0 0]>
+            <[tmvector3f][Pivot][0.31695 0.8 -0.0016]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][AileronLeft]>
+            <[string8][GeometryList][AileronLeft]>
+            <[uint32][PositionID][AileronLeftBody.R]>
+            <[uint32][OrientationID][AileronLeftBody.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][FlapLeft]>
+            <[string8][GeometryList][FlapLeft]>
+            <[uint32][PositionID][FlapLeftBody.R]>
+            <[uint32][OrientationID][FlapLeftBody.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][AirbrakeLeft]>
+            <[string8][GeometryList][AirbrakeLeft]>
+            <[uint32][PositionID][AirbrakeLeftBody.R]>
+            <[uint32][OrientationID][AirbrakeLeftBody.Q]>
+        >
+        <[string8][object][rotatingbodygraphics]
+            <[string8][Name][RightPropeller]>
+            <[string8][GeometryList][PropellerRight]>
+            <[uint32][PositionID][RightWing.R]>
+            <[uint32][OrientationID][RightWing.Q]>
+            <[uint32][AngleID][RightPropeller.RotationAngle]>
+            <[tmvector3f][Axis][-1 0 0]>
+            <[tmvector3f][Pivot][0.31695 -0.8 -0.0016]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][AileronRight]>
+            <[string8][GeometryList][AileronRight]>
+            <[uint32][PositionID][AileronRightBody.R]>
+            <[uint32][OrientationID][AileronRightBody.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][FlapRight]>
+            <[string8][GeometryList][FlapRight]>
+            <[uint32][PositionID][FlapRightBody.R]>
+            <[uint32][OrientationID][FlapRightBody.Q]>
+        >
+        <[string8][object][rigidbodygraphics]
+            <[string8][Name][AirbrakeRight]>
+            <[string8][GeometryList][AirbrakeRight]>
+            <[uint32][PositionID][AirbrakeRightBody.R]>
+            <[uint32][OrientationID][AirbrakeRightBody.Q]>
+        >
+    >
+    <[int32][sound][0]
+        <[string8][object][soundengine]
+            <[uint32][PositionID][LeftWing.R]>
+            <[uint32][VelocityID][LeftWing.V]>
+            <[uint32][RPMID][LeftEngine.RotationSpeed]>
+            <[uint32][VolumeID][ServoThrottle.Output]>
+            <[string8][Sound0][epower_12s_idle.tsb]>
+            <[string8][Sound1][epower_12s_mid.tsb]>
+            <[string8][Sound2][epower_12s_full.tsb]>
+            <[float64][Sound0RPM][1000]>
+            <[float64][Sound1RPM][2800]>
+            <[float64][Sound2RPM][4800]>
+            <[float64array][Volume0][0 0 500 0.4 1500 0 40000 0]>
+            <[float64array][Volume1][0 0 500 0 1500 0.7 3000 0.25 40000 0]>
+            <[float64array][Volume2][0 0 1800 0 3500 0.8 40000 0.8]>
+        >
+        <[string8][object][soundengine]
+            <[uint32][PositionID][RightWing.R]>
+            <[uint32][VelocityID][RightWing.V]>
+            <[uint32][RPMID][RightEngine.RotationSpeed]>
+            <[uint32][VolumeID][ServoThrottle.Output]>
+            <[string8][Sound0][epower_12s_idle.tsb]>
+            <[string8][Sound1][epower_12s_mid.tsb]>
+            <[string8][Sound2][epower_12s_full.tsb]>
+            <[float64][Sound0RPM][1000]>
+            <[float64][Sound1RPM][2800]>
+            <[float64][Sound2RPM][4800]>
+            <[float64array][Volume0][0 0 500 0.4 1500 0 40000 0]>
+            <[float64array][Volume1][0 0 500 0 1500 0.7 3000 0.25 40000 0]>
+            <[float64array][Volume2][0 0 1800 0 3500 0.8 40000 0.8]>
+        >
+    >
+>
