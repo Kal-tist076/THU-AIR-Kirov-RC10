@@ -1,0 +1,36 @@
+<[file][][]
+    <[modelinformation][][]
+        <[list_vector4_float64][ContactPoints][(1.60763 0 -0.55795 0.034) (-0.10705 0.4 -0.5316 0.06) (-0.10705 -0.4 -0.5316 0.06)]>
+        <[float64][Scale][1]>
+        <[float64][Mass][26.95]>
+        <[float64][WingSpan][6]>
+        <[float64][MinimumSpeed][10]>
+        <[float64][MaximumSpeed][30]>
+        <[bool][Airplane][true]>
+        <[bool][Helicopter][false]>
+        <[bool][Quadcopter][false]>
+        <[bool][Glider][false]>
+        <[bool][FloatPlane][false]>
+        <[bool][Jet][false]>
+        <[bool][ScaleModel][false]>
+        <[bool][TrueScale][false]>
+        <[bool][Aerobatic][false]>
+        <[bool][Special][false]>
+        <[bool][Gear][true]>
+        <[bool][Retracts][true]>
+        <[bool][Flaps][true]>
+        <[bool][GliderEngine][false]>
+        <[bool][ThrustReverse][false]>
+        <[string8][DisplayName][THU AIR Kirov (12 kg payload)]>
+        <[list_string_ml][DescriptionText][]
+            <[string_ml][element][0]
+                <[string8][Language][en]>
+                <[string8][Text][THU AIR Kirov / CUADC 2026. Total mass 26.95 kg with 12 kg payload. Twin electric, 6 m span. RC10 approximation.]>
+            >
+            <[string_ml][element][1]
+                <[string8][Language][cn]>
+                <[string8][Text][清华 THU AIR 2026 限时载运机，翼展 6 米，总质量 26.95 千克，装载量 12 千克。双发电动，手动操纵。减速板控制扰流板。可收放。]>
+            >
+        >
+    >
+>
